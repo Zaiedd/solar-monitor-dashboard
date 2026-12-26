@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مراقب الطاقة الشمسية</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <strong>سولار مونيتور</strong>
+          <span>مركز التحكم</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="#/overview" data-route="overview" class="active"><span class="nav-dot"></span>نظرة عامة</a>
+        <a href="#/analytics" data-route="analytics"><span class="nav-dot"></span>التحليلات</a>
+        <a href="#/live" data-route="live"><span class="nav-dot"></span>مباشر</a>
+        <a href="#/alerts" data-route="alerts"><span class="nav-dot"></span>التنبيهات</a>
+        <a href="#/devices" data-route="devices"><span class="nav-dot"></span>الأجهزة</a>
+        <a href="#/health" data-route="health"><span class="nav-dot"></span>حالة النظام</a>
+        <a href="#/settings" data-route="settings"><span class="nav-dot"></span>الإعدادات</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="demo-badge">بيانات تجريبية</span>
+        <span class="sidebar-note">النسخة المحدثة للويب</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header id="topbar" class="topbar">
+        <div class="page-title">
+          <h1 id="page-title">نظرة عامة</h1>
+          <p id="page-subtitle">متابعة إنتاج الطاقة لحظة بلحظة</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="demo-badge">تجريبي</span>
+          <span id="status-pill" class="status-pill"><i></i>متصل<button type="button" class="unit-sample" aria-label="مثال درجة الحرارة"><bdo dir="ltr">25.5 °C</bdo></button></span>
+          <label class="device-label" for="device-switcher">الجهاز النشط</label>
+          <select id="device-switcher" aria-label="اختيار الجهاز"></select>
+        </div>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="tooltip" class="tooltip" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
